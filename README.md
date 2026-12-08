@@ -21,3 +21,4 @@ Hands-on 360° IT and cybersecurity professional working across systems administ
 | :--- | :--- | :--- |
 | **AegisFlow** | Enterprise Network Traffic Intelligence Platform — PingPlotter-style route tracing, local network & Wi-Fi discovery, real-time flow analytics, 2D/3D topology, NetFlow/IPFIX & security intelligence. | [Y0C3F/AegisFlow](https://github.com/Y0C3F/AegisFlow) |
 | **AegisMap** | Network discovery, asset availability, ICMP/port reconnaissance, and security visibility platform. | [Y0C3F/AegisMap](https://github.com/Y0C3F/AegisMap) |
+| **RetestKit** | 3D Link & IP Address Intelligence Auditor — 8-component URL anatomy, passive subdomain discovery (`crt.sh` + TLS SANs), IP/ASN/Geo & extended DNS, TLS/X.509 & HTTP security matrix, tech stack fingerprinting, live headless screenshots, and SHA-256 evidence. | [Y0C3F/RetestKit](https://github.com/Y0C3F/RetestKit) |
