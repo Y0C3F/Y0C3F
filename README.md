@@ -1,23 +1,23 @@
-# Y0C3F
+# Hi, I'm Y0C3F 👋
 
-**Network Security Architect & Cybersecurity Engineer**  
-Building Open-Source Network Intelligence & Defensive Security Tools
+### IT & Cybersecurity Specialist — 360° Infrastructure, Networking & Security
 
----
-
-## Featured Projects
-
-### [AegisFlow](https://github.com/Y0C3F/AegisFlow)
-Enterprise Network Traffic Intelligence Platform — PingPlotter Route Tracer, Local Network & Wi-Fi Discovery, Real-Time Flow Analytics, 2D/3D Topology, NetFlow/IPFIX & Security Intelligence.
-
-### [AegisMap](https://github.com/Y0C3F/AegisMap)
-Enterprise Network Discovery, 3D Live Traffic Topology, Angry IP-Style Multi-Method Probing & Threat Intel/OSINT Platform (Python + FastAPI + Nmap + Scapy + Three.js + Cytoscape.js).
+Hands-on 360° IT and cybersecurity professional working across systems administration, network engineering, traffic intelligence, and both offensive (pentesting) and defensive security. I build practical, open-source tools to diagnose networks, map assets, and strengthen security posture.
 
 ---
 
-## Core Areas & Stack
+### Core Domains
 
-- **Network Traffic Intelligence**: NetFlow / IPFIX telemetry, route tracing, packet & flow analytics
-- **Defensive Security & Discovery**: Local network & Wi-Fi discovery, multi-method probing, threat intel & OSINT
-- **Backend & APIs**: Python, FastAPI, asynchronous telemetry pipelines
-- **2D / 3D Visualization**: Three.js, Cytoscape.js, interactive live network topology
+- **IT Systems & Infrastructure**: Windows/Linux administration, virtualization, containers (`Docker`), automation & scripting (`Python`, `PowerShell`, `Bash`).
+- **Networking & Traffic Intelligence**: NetFlow v5/v9, IPFIX, PCAP analysis, multi-hop latency/jitter diagnostics, LAN/Wi-Fi discovery, and 2D/3D topology mapping.
+- **Cybersecurity (360°)**: Penetration testing & reconnaissance, vulnerability assessment, anomaly detection, segmentation policies, and firewall rule auditing.
+- **Software & API Engineering**: `Python`, `FastAPI`, `SQLAlchemy`, `JavaScript`, `Three.js`, `Cytoscape.js`.
+
+---
+
+### Featured Open-Source Projects
+
+| Project | Description | Link |
+| :--- | :--- | :--- |
+| **AegisFlow** | Enterprise Network Traffic Intelligence Platform — PingPlotter-style route tracing, local network & Wi-Fi discovery, real-time flow analytics, 2D/3D topology, NetFlow/IPFIX & security intelligence. | [Y0C3F/AegisFlow](https://github.com/Y0C3F/AegisFlow) |
+| **AegisMap** | Network discovery, asset availability, ICMP/port reconnaissance, and security visibility platform. | [Y0C3F/AegisMap](https://github.com/Y0C3F/AegisMap) |
