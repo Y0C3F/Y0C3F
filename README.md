@@ -19,6 +19,7 @@ Hands-on 360° IT and cybersecurity professional working across systems administ
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
+| **netIP-Helper** | Client-Side Network Engineering & IP Intelligence Suite — Public IP OSINT (`ipinfo.io`/`ipwho.is`), IPv4/IPv6 Classifier, CIDR & Subnet Calculator, Port Validator (57-port DB), and Subnet Overlap Matrix. | [Y0C3F/netIP-Helper](https://github.com/Y0C3F/netIP-Helper) |
 | **AegisFlow** | Enterprise Network Traffic Intelligence Platform — PingPlotter-style route tracing, local network & Wi-Fi discovery, real-time flow analytics, 2D/3D topology, NetFlow/IPFIX & security intelligence. | [Y0C3F/AegisFlow](https://github.com/Y0C3F/AegisFlow) |
 | **AegisMap** | Network discovery, asset availability, ICMP/port reconnaissance, and security visibility platform. | [Y0C3F/AegisMap](https://github.com/Y0C3F/AegisMap) |
 | **RetestKit** | 3D Link & IP Address Intelligence Auditor — 8-component URL anatomy, passive subdomain discovery (`crt.sh` + TLS SANs), IP/ASN/Geo & extended DNS, TLS/X.509 & HTTP security matrix, tech stack fingerprinting, live headless screenshots, and SHA-256 evidence. | [Y0C3F/RetestKit](https://github.com/Y0C3F/RetestKit) |
