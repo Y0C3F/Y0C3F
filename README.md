@@ -19,6 +19,7 @@ Hands-on 360° IT and cybersecurity professional working across systems administ
 
 | Project | Description | Link |
 | :--- | :--- | :--- |
+| **Yousecop-CyberMap-3D** | Real-Time 3D Global Cyber Threat Map & Telemetry Command Center — 60 FPS Three.js Globe, 1s Auto-Sync, Dual Themes (ToolNova Night & Royal World), 2D Satellite Arc Map (Leaflet), Multi-Source Feeds (Radware/FortiGuard/SecureGateway/HTTPCS) & SIEM Console. | [Y0C3F/Yousecop-CyberMap-3D](https://github.com/Y0C3F/Yousecop-CyberMap-3D) |
 | **netIP-Helper** | Client-Side Network Engineering & IP Intelligence Suite — Public IP OSINT (`ipinfo.io`/`ipwho.is`), IPv4/IPv6 Classifier, CIDR & Subnet Calculator, Port Validator (57-port DB), and Subnet Overlap Matrix. | [Y0C3F/netIP-Helper](https://github.com/Y0C3F/netIP-Helper) |
 | **Yousecops-Vull-Ransomware-Info** | Real-Time Vulnerability (CVE / CISA KEV / EPSS / NVD 2.0) & Ransomware Intelligence Platform — 1s Auto-Sync, Victim Ledger, 21 Threat Actor MITRE ATT&CK Profiles, Defacement Archive & 3 Themes. | [Y0C3F/Yousecops-Vull-Ransomware-Info](https://github.com/Y0C3F/Yousecops-Vull-Ransomware-Info) |
 | **Yousecop-Security-Center-Helper** | Real-Time Incident Response & Multi-Cloud Security Operations Center — 1s Auto-Sync, CISA/HivePro/Ermes/Cofense Advisories, 22 IR Playbooks, MTTD/MTTR Timeline Builder, 7-Domain DFIR Command Center, 5×5 Risk Matrix & IOC Extractor, 20 IR Templates, and AWS/Azure/GCP/Hybrid Hardening & Comparison Matrices. | [Y0C3F/Yousecop-Security-Center-Helper](https://github.com/Y0C3F/Yousecop-Security-Center-Helper) |
